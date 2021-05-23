@@ -9,4 +9,4 @@
 * From **Advance your journey** page, click **Find your first course**.
 * From **GitHub Learning Lab** page, click **Start Learning with GitHub Learning Lab.**
 
-From the L**aunch your first-course** page, follow the steps to learn about working with Github.
+From the **Launch your first-course** page, follow the steps to learn about working with GitHub.

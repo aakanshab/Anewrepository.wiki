@@ -1,4 +1,4 @@
-#Signup for a GitHub account
+## Signup for a GitHub account
 * From the GitHub website, click Sign up. A Create Your Account page displays.
 * From the Create Your Account page, type Username, your Email address, and a Password.
 * Verify Your Account and click Create Account.

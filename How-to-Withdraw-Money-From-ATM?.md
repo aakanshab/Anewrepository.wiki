@@ -1,6 +1,6 @@
 **Prerequisites**
-You must have a Debit cum ATM Card with a PIN.
-You must have money in your account.
+* You must have a Debit cum ATM Card with a PIN.
+* You must have money in your account.
 
 ***
 

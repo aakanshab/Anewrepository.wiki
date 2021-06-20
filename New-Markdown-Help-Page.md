@@ -2,6 +2,7 @@
 # heading 1
 ## Heading 2
 ### Heading 3
+
 *italics*
 > This is how we post a quote 
 
@@ -18,6 +19,7 @@ Ordered List
 Unordered List
 * List Item 1
 * List Item 2
++ List item 2a
 - List item 3
 - List Item 4
 
@@ -32,13 +34,18 @@ Link
 
 Images
 ![Alternate Text] (Image Url)
+![New Page](https://github.com/aakanshab/Anewrepository/blob/main/Pics/assignment_image_1.jpg)
 
 
 ***
 |Symbols|Symbols|
 |:-:| :-:|
-|New Text1|New Text 2|
+|*|\*|
+|-|\-|
 
 
 ***
 `New code`
+
+***
+
